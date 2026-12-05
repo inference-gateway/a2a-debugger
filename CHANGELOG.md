@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.11.4](https://github.com/inference-gateway/a2a-debugger/compare/v0.11.3...v0.11.4) (2026-12-05)
+
+### 👷 CI
+
+* align Dependabot schedule and grouping ([#170](https://github.com/inference-gateway/a2a-debugger/issues/170)) ([1198254](https://github.com/inference-gateway/a2a-debugger/commit/119825483c5030c2b1fbdc12eb4a67da2b9a439c))
+* set up orchestrators from repos.yaml ([#172](https://github.com/inference-gateway/a2a-debugger/issues/172)) ([6de9337](https://github.com/inference-gateway/a2a-debugger/commit/6de9337ad0179eeb59a6a2a2b9216d7511324577))
+
+### 📚 Documentation
+
+* **agents:** sync AGENTS.md with current release flow and test layout ([#173](https://github.com/inference-gateway/a2a-debugger/issues/173)) ([8639d70](https://github.com/inference-gateway/a2a-debugger/commit/8639d7017214456de764d30e007e3de09bc83e3d))
+
+### 🔧 Miscellaneous
+
+* **deps:** bump claude-code 2.1.308 -> 2.1.318 ([#165](https://github.com/inference-gateway/a2a-debugger/issues/165)) ([914301f](https://github.com/inference-gateway/a2a-debugger/commit/914301fab9a8112bde7cd844356abe5783804cc7))
+* **deps:** bump flox dependencies to latest ([#168](https://github.com/inference-gateway/a2a-debugger/issues/168)) ([ac05c57](https://github.com/inference-gateway/a2a-debugger/commit/ac05c57971cf815bd6eb08f13b588416a40a41df))
+* **deps:** bump flox dependencies to latest ([#169](https://github.com/inference-gateway/a2a-debugger/issues/169)) ([bd615e1](https://github.com/inference-gateway/a2a-debugger/commit/bd615e19396b36d9aa59fc7f6c63da5d9af46f8d))
+
+### 🔨 Miscellaneous
+
+* **deps:** bump github.com/inference-gateway/adk ([#171](https://github.com/inference-gateway/a2a-debugger/issues/171)) ([7aa03b7](https://github.com/inference-gateway/a2a-debugger/commit/7aa03b79b5d9a4474e6a4766172e8026edddc803))
+* **deps:** bump github.com/inference-gateway/adk ([#175](https://github.com/inference-gateway/a2a-debugger/issues/175)) ([0932359](https://github.com/inference-gateway/a2a-debugger/commit/0932359174228b0040b7b0291dd0c10c24eea673))
+* **deps:** bump go.opentelemetry.io/otel/sdk from 1.46.0 to 1.47.0 ([#166](https://github.com/inference-gateway/a2a-debugger/issues/166)) ([f0c866b](https://github.com/inference-gateway/a2a-debugger/commit/f0c866bf7c50f75ce97fbabffd91e2d1e8138a95))
+* **deps:** bump sigstore/cosign-installer ([#176](https://github.com/inference-gateway/a2a-debugger/issues/176)) ([d12fc7a](https://github.com/inference-gateway/a2a-debugger/commit/d12fc7ac1bcb6665e6aa09b2bd00ab927b5bf39c))
+* **deps:** bump the github-actions group with 2 updates ([#174](https://github.com/inference-gateway/a2a-debugger/issues/174)) ([92ed254](https://github.com/inference-gateway/a2a-debugger/commit/92ed254538528bc25d654753b8c299b1c22ece06))
+
 ## [0.11.3](https://github.com/inference-gateway/a2a-debugger/compare/v0.11.2...v0.11.3) (2026-11-09)
 
 ### ♻️ Improvements
